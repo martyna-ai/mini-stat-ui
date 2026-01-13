@@ -1,0 +1,6 @@
+report_id,reporter_id,reporter_name,period,asset_class,instrument,currency,amount_eur,country,sector,book,trade_date
+RPT-C-001,FM003,Aurum Invest MB,2025-12,Loans,SME loan,EUR,420000,LV,Non-financial corporates,Banking,2025-12-07
+RPT-C-001,FM003,Aurum Invest MB,2025-12,Deposits,Household deposit,EUR,210000,LV,Households,Banking,2025-12-09
+RPT-C-001,FM003,Aurum Invest MB,2025-12,Securities,Corporate bond,EUR,180000,DE,Non-financial corporates,Trading,2025-12-16
+RPT-C-001,FM003,Aurum Invest MB,2025-12,Securities,Equity (listed),EUR,95000,LT,Non-financial corporates,Trading,2025-12-21
+RPT-C-001,FM003,Aurum Invest MB,2025-12,Securities,Government bond,EUR,260000,EE,General government,Trading,2025-12-29

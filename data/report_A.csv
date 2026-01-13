@@ -1,0 +1,6 @@
+report_id,reporter_id,reporter_name,period,asset_class,instrument,currency,amount_eur,country,sector,book,trade_date
+RPT-A-001,FM001,Baltic Finance UAB,2025-12,Loans,Residential mortgage,EUR,1200000,LT,Households,Banking,2025-12-10
+RPT-A-001,FM001,Baltic Finance UAB,2025-12,Loans,SME loan,EUR,850000,LT,Non-financial corporates,Banking,2025-12-12
+RPT-A-001,FM001,Baltic Finance UAB,2025-12,Deposits,Household deposit,EUR,640000,LT,Households,Banking,2025-12-15
+RPT-A-001,FM001,Baltic Finance UAB,2025-12,Securities,Government bond,EUR,430000,LT,General government,Trading,2025-12-18
+RPT-A-001,FM001,Baltic Finance UAB,2025-12,Securities,Corporate bond,EUR,210000,LV,Non-financial corporates,Trading,2025-12-20

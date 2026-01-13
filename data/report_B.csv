@@ -1,0 +1,6 @@
+report_id,reporter_id,reporter_name,period,asset_class,instrument,currency,amount_eur,country,sector,book,trade_date
+RPT-B-001,FM002,NordEast Capital AS,2025-12,Loans,Consumer loan,EUR,300000,EE,Households,Banking,2025-12-05
+RPT-B-001,FM002,NordEast Capital AS,2025-12,Loans,SME loan,EUR,620000,EE,Non-financial corporates,Banking,2025-12-11
+RPT-B-001,FM002,NordEast Capital AS,2025-12,Deposits,Corporate deposit,EUR,500000,EE,Non-financial corporates,Banking,2025-12-14
+RPT-B-001,FM002,NordEast Capital AS,2025-12,Securities,Equity (listed),EUR,275000,US,Non-financial corporates,Trading,2025-12-22
+RPT-B-001,FM002,NordEast Capital AS,2025-12,Securities,Government bond,EUR,390000,LT,General government,Trading,2025-12-27
