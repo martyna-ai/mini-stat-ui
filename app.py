@@ -9,18 +9,6 @@ if "combined_df" not in st.session_state:
 st.title("Mini Stat UI (MVP)")
 st.write("Jei matai šį tekstą – Streamlit veikia ✅")
 
-df = pl.DataFrame(
-    {
-        "date": ["2024-01-01", "2024-01-02", "2024-01-03"],
-        "country": ["LT", "LV", "EE"],
-        "amount": [100, 150, 90],
-    }
-)
-
-st.subheader("Testinė lentelė")
-st.dataframe(df.to_pandas(), use_container_width=True)
-
-
 
 st.divider()
 st.subheader("Įkelk CSV failą")
@@ -87,9 +75,42 @@ else:
             .sort("total_amount_eur", descending=True)
         )
 
+        # 3) Suma pagal sector
+        by_sector = (
+            df.group_by("sector")
+            .agg(pl.col("amount_eur").sum().alias("total_amount_eur"))
+            .sort("total_amount_eur", descending=True)
+        )
+
+        st.write("### Suma pagal sector")
+        st.dataframe(by_sector.to_pandas(), use_container_width=True)
+
+        # 4) Suma pagal reporter_name
+        by_reporter = (
+            df.group_by("reporter_name")
+            .agg(pl.col("amount_eur").sum().alias("total_amount_eur"))
+            .sort("total_amount_eur", descending=True)
+        )
+
+        st.write("### Suma pagal rinkos dalyvį (reporter)")
+        st.dataframe(by_reporter.to_pandas(), use_container_width=True)
+
+        # 5) Asset class x country (pivot tipo)
+        by_asset_country = (
+            df.group_by(["asset_class", "country"])
+            .agg(pl.col("amount_eur").sum().alias("total_amount_eur"))
+            .sort("total_amount_eur", descending=True)
+        )
+
+        st.write("### Asset class × Country")
+        st.dataframe(by_asset_country.to_pandas(), use_container_width=True)
+
+
         st.write("### Suma pagal asset_class")
         st.dataframe(by_asset_class.to_pandas(), use_container_width=True)
 
         st.write("### Suma pagal country")
         st.dataframe(by_country.to_pandas(), use_container_width=True)
         st.success("Statistika apskaičiuota!")
+
+        
