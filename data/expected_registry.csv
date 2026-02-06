@@ -1,11 +1,11 @@
-report_file,reporter_id,reporter_name,expected_period
-report_A.csv,FM001,AB Baltic Bank,2025-12
-report_B.csv,FM002,UAB Finansai LT,2025-12
-report_C.csv,FM003,UAB Investicijos,2025-12
-report_D.csv,FM004,UAB Capital Group,2025-12
-report_E.csv,FM005,UAB North Finance,2025-12
-report_F.csv,FM006,AB Vilniaus Kreditas,2025-12
-report_G.csv,FM007,UAB Klaipėdos Invest,2025-11
-report_H.csv,FM008,AB Riga Funds,2025-12
-report_I.csv,FM009,UAB Tallinn Capital,2025-10
-report_J.csv,FM010,AB Baltic Trading,2025-12
+reporter_id,reporter_name,sector,country
+PI001,UAB Baltic Payments,PAY,LT
+PI002,UAB FinPay LT,PAY,LT
+PI003,UAB Digital Transfers,FIN,LT
+PI004,UAB Capital Payments,FIN,LT
+PI005,UAB NorthPay,PAY,LT
+PI006,UAB PayUnion,PAY,LT
+PI007,UAB Klaipėda Payments,PAY,LT
+PI008,UAB RigaPay,XBD,LV
+PI009,UAB TallinnPay,XBD,EE
+PI010,UAB Baltic E-Money,EMI,LT
